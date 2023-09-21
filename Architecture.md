@@ -38,8 +38,8 @@ Description of what this endpoint does.
 - **URL:** `/https://api.synthesia.io/v2/videos`
 - **Method:** `POST`
 - **Parameters:**
-  - Parameter 1: ```json
-{
+  - Parameter 1: 
+```javascript{
     "test": true,
     "input": [{
         "scriptText": "Hi, this is demo from OM",
@@ -53,7 +53,8 @@ Description of what this endpoint does.
 ##### Response
 
 - **Status Code:** 200 OK
-- **Response Body:** {
+- **Response Body:** 
+{
     "createdAt": 1695288113,
     "id": "2cc145e4-dc88-4859-9726-039e9e428326",
     "lastUpdatedAt": 1695288113,
