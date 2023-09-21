@@ -1,3 +1,6 @@
-# Introduction to the APIS
+## Table of contents
 
-## [deploy-menu Post API](https://dev-api.videomagic.app/deploy-menu)
+- Introduction
+- APIS
+
+
