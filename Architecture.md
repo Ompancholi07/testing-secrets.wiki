@@ -54,13 +54,14 @@ Description of what this endpoint does.
 
 - **Status Code:** 200 OK
 - **Response Body:** 
-{
+```{
     "createdAt": 1695288113,
     "id": "2cc145e4-dc88-4859-9726-039e9e428326",
     "lastUpdatedAt": 1695288113,
     "status": "in_progress",
     "visibility": "private"
 }
+```
 
 ### Endpoint 2
 
