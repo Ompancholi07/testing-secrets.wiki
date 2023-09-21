@@ -4,7 +4,7 @@ Welcome to the documentation for our API. This document provides detailed inform
 
 ## Table of Contents
 
-- [Introduction]
+- [Introduction](#introduction)
 - [Authentication](#authentication)
 - [Endpoints](#endpoints)
   - [Endpoint 1](#endpoint-1)
