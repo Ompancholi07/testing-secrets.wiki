@@ -7,6 +7,7 @@
 
 - APIS
   * [deploy-menu Post API](https://dev-api.videomagic.app/deploy-menu)
+  ---id|---user|
 
 
 
