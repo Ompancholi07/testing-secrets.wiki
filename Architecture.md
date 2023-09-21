@@ -13,7 +13,9 @@ Welcome to the documentation for our API. This document provides detailed inform
 
 ## Introduction
 
-Provide a brief introduction to your API, its purpose, and any key features.
+**synthesia-automation API** helps the user create customised AI generated videos with custom message. The user has freedom to adjust the Avatar, voice and has 100+ language options.
+
+**disable-menu API** is an admin feature created for the admin to control the main-menu and sub-menus of the admin panel's menu page. The API helps to enable or disable the menu from admin panel as well as the UI.
 
 ## Authentication
 
@@ -92,15 +94,11 @@ Description of what this endpoint does.
       };
 ```
 
-## Versioning
-
-Explain your API versioning strategy and how users can specify the API version they want to use.
-
 
 ## Conclusion
 
-Wrap up the documentation with any additional information or closing remarks.
+This is just a sample documentation for our backend APIS. In the same way we can created an entire documentation for all the APIs. Please verify and suggest your views [here](https://github.com/orgs/videomagicllc/projects/20/views/1?filterQuery=om&pane=issue&itemId=39328461).
 
 ---
 
-Thank you for using our API! If you have any questions or need further assistance, please don't hesitate to contact our support team at [support@example.com](mailto:support@example.com).
+
