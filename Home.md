@@ -6,10 +6,9 @@
 
 
 - APIS
-  * [deploy-menu Post API](https://dev-api.videomagic.app/deploy-menu)
-| Syntax      | Description | Test Text     |
-| :---        |    :----:   |          ---: |
-| Header      | Title       | Here's this   |
-| Paragraph   | Text        | And more      |
+  * deploy-menu Post API
+     * (https://dev-api.videomagic.app/deploy-menu)
+  * deploy-menu GET API
+     *(https://dev-api.videomagic.app/deploy-menu)
 
 
