@@ -8,7 +8,7 @@ Welcome to the documentation for our API. This document provides detailed inform
 - [Authentication](#authentication)
 - [Endpoints](#endpoints)
   - [synthesia-automation](#endpoint-1)
-  - [Endpoint 2](#endpoint-2)
+  - [disable-menu](#endpoint-2)
 - [Error Handling](#error-handling)
 - [Sample Requests and Responses](#sample-requests-and-responses)
 - [Versioning](#versioning)
@@ -31,7 +31,7 @@ List and describe the available endpoints in your API.
 
 #### `POST /(https://api.synthesia.io/v2/videos)`
 
-Description of what this endpoint does.
+This API is used for video creation using synthesia feature.
 
 ##### Request
 
@@ -39,7 +39,8 @@ Description of what this endpoint does.
 - **Method:** `POST`
 - **Parameters:**
   - Parameter 1: 
-```javascript{
+```
+{
     "test": true,
     "input": [{
         "scriptText": "Hi, this is demo from OM",
@@ -54,7 +55,8 @@ Description of what this endpoint does.
 
 - **Status Code:** 200 OK
 - **Response Body:** 
-```{
+```
+{
     "createdAt": 1695288113,
     "id": "2cc145e4-dc88-4859-9726-039e9e428326",
     "lastUpdatedAt": 1695288113,
@@ -63,9 +65,9 @@ Description of what this endpoint does.
 }
 ```
 
-### Endpoint 2
+### disable-menu API
 
-#### `POST /endpoint-2`
+#### `PUT /https://dev-api.videomagic.app/disable-menu/`
 
 Description of what this endpoint does.
 
