@@ -9,10 +9,6 @@ Welcome to the documentation for our API. This document provides detailed inform
 - [Endpoints](#endpoints)
   - [synthesia-automation](#endpoint-1)
   - [disable-menu](#endpoint-2)
-- [Error Handling](#error-handling)
-- [Sample Requests and Responses](#sample-requests-and-responses)
-- [Versioning](#versioning)
-- [Rate Limits](#rate-limits)
 - [Conclusion](#conclusion)
 
 ## Introduction
@@ -96,18 +92,10 @@ Description of what this endpoint does.
       };
 ```
 
-
-## Sample Requests and Responses
-
-Provide some sample API requests and responses to help users understand how to use your API effectively.
-
 ## Versioning
 
 Explain your API versioning strategy and how users can specify the API version they want to use.
 
-## Rate Limits
-
-Describe any rate limiting or usage restrictions for your API.
 
 ## Conclusion
 
