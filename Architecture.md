@@ -7,7 +7,7 @@ Welcome to the documentation for our API. This document provides detailed inform
 - [Introduction](#introduction)
 - [Authentication](#authentication)
 - [Endpoints](#endpoints)
-  - [Endpoint 1](#endpoint-1)
+  - [synthesia-automation](#endpoint-1)
   - [Endpoint 2](#endpoint-2)
 - [Error Handling](#error-handling)
 - [Sample Requests and Responses](#sample-requests-and-responses)
