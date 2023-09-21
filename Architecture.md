@@ -13,9 +13,9 @@ Welcome to the documentation for our API. This document provides detailed inform
 
 ## Introduction
 
-**synthesia-automation API** helps the user create customised AI generated videos with custom message. The user has freedom to adjust the Avatar, voice and has 100+ language options.
+**1. _synthesia-automation API_** helps the user create customised AI generated videos with custom message. The user has freedom to adjust the Avatar, voice and has 100+ language options.
 
-**disable-menu API** is an admin feature created for the admin to control the main-menu and sub-menus of the admin panel's menu page. The API helps to enable or disable the menu from admin panel as well as the UI.
+**2. _disable-menu API_** is an admin feature created for the admin to control the main-menu and sub-menus of the admin panel's menu page. The API helps to enable or disable the menu from admin panel as well as the UI.
 
 ## Authentication
 
