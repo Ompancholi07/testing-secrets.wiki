@@ -6,7 +6,7 @@ Welcome to the documentation for our API. This document provides detailed inform
 
 - [Introduction](#introduction)
 - [Authentication](#authentication)
-- [Endpoints](#endpoints)
+- [API Endpoints](#endpoints)
   - [synthesia-automation](#endpoint-1)
   - [disable-menu](#endpoint-2)
 - [Conclusion](#conclusion)
@@ -21,7 +21,7 @@ Welcome to the documentation for our API. This document provides detailed inform
 
 Explain how users can authenticate with your API, whether it uses API keys, OAuth, or another method.
 
-## Endpoints
+## API Endpoints
 
 Here we are working on demo documentation of synthesia API and disable-menu API
 
