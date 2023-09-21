@@ -27,24 +27,39 @@ Explain how users can authenticate with your API, whether it uses API keys, OAut
 
 List and describe the available endpoints in your API.
 
-### Endpoint 1
+### synthesia-automation
 
-#### `GET /endpoint-1`
+#### `POST /(https://api.synthesia.io/v2/videos)`
 
 Description of what this endpoint does.
 
 ##### Request
 
-- **URL:** `/endpoint-1`
-- **Method:** `GET`
+- **URL:** `/https://api.synthesia.io/v2/videos`
+- **Method:** `POST`
 - **Parameters:** (List parameters and their descriptions here)
-  - Parameter 1: Description
-  - Parameter 2: Description
+  - Parameter 1: ```
+{
+    "test": true,
+    "input": [{
+        "scriptText": "Hi, this is demo from OM",
+        "avatar": "laura_costume1_cameraA",
+        "background": "warm_white"
+    }],
+     "soundtrack": "urban"
+}
+```
 
 ##### Response
 
 - **Status Code:** 200 OK
-- **Response Body:** (Provide an example response body)
+- **Response Body:** {
+    "createdAt": 1695288113,
+    "id": "2cc145e4-dc88-4859-9726-039e9e428326",
+    "lastUpdatedAt": 1695288113,
+    "status": "in_progress",
+    "visibility": "private"
+}
 
 ### Endpoint 2
 
