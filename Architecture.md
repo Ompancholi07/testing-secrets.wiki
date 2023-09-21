@@ -37,8 +37,8 @@ Description of what this endpoint does.
 
 - **URL:** `/https://api.synthesia.io/v2/videos`
 - **Method:** `POST`
-- **Parameters:** (List parameters and their descriptions here)
-  - Parameter 1: ```
+- **Parameters:**
+  - Parameter 1: ```json
 {
     "test": true,
     "input": [{
