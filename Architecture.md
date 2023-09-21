@@ -25,7 +25,7 @@ Explain how users can authenticate with your API, whether it uses API keys, OAut
 
 ## Endpoints
 
-List and describe the available endpoints in your API.
+Here we are working on demo documentation of synthesia API and disable-menu API
 
 ### synthesia-automation
 
@@ -73,20 +73,29 @@ Description of what this endpoint does.
 
 ##### Request
 
-- **URL:** `/endpoint-2`
-- **Method:** `POST`
-- **Parameters:** (List parameters and their descriptions here)
-  - Parameter 1: Description
-  - Parameter 2: Description
+- **URL:** `/https://dev-api.videomagic.app/disable-menu/`
+- **Method:** `PUT`
+- **Parameters:** 
+  - Parameter 1: 
+```
+{
+    "id": "4e4cb2f5-90ee-4565-9d71-64ec4bae2d4e",
+    "value": 1
+}
+```
 
 ##### Response
 
 - **Status Code:** 201 Created
-- **Response Body:** (Provide an example response body)
+- **Response Body:** 
+```
+{
+        status: "success",
+        message: "Record updated successfully",
+        data: Record with id :4e4cb2f5-90ee-4565-9d71-64ec4bae2d4e is updated
+      };
+```
 
-## Error Handling
-
-Explain how errors are handled in your API and provide a list of common error codes and their meanings.
 
 ## Sample Requests and Responses
 
