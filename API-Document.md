@@ -37,7 +37,7 @@ This API is used for video creation using synthesia feature.
 - **Method:** `POST`
 - **Parameters:**
   - Parameter 1: 
-```
+```json
 {
     "test": true,
     "input": [{
@@ -53,7 +53,7 @@ This API is used for video creation using synthesia feature.
 
 - **Status Code:** 200 OK
 - **Response Body:** 
-```
+```json
 {
     "createdAt": 1695288113,
     "id": "2cc145e4-dc88-4859-9726-039e9e428326",
