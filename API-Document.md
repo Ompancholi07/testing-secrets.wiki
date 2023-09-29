@@ -53,6 +53,7 @@ This API is used for video creation using synthesia feature.
 
 - **Status Code:** 200 OK
 - **Response Body:** 
+
 ```javascript
 {
     "createdAt": 1695288113,
@@ -73,8 +74,8 @@ Description of what this endpoint does.
 
 - **URL:** `/https://dev-api.videomagic.app/disable-menu/`
 - **Method:** `PUT`
-- **Parameters:** 
-  - Parameter 1: 
+- **Parameters:**
+
 ```javascript
 {
     "id": "4e4cb2f5-90ee-4565-9d71-64ec4bae2d4e",
@@ -86,6 +87,7 @@ Description of what this endpoint does.
 
 - **Status Code:** 201 Created
 - **Response Body:** 
+
 ```javascript
 {
         status: "success",
