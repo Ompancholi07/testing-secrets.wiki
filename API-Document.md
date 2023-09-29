@@ -7,8 +7,8 @@ Welcome to the documentation for our API. This document provides detailed inform
 - [Introduction](#introduction)
 - [Authentication](#authentication)
 - [API Endpoints](#endpoints)
-  - [synthesia-automation]
-  - [disable-menu](#endpoint-2)
+  - [synthesia-automation]()
+  - [disable](#endpoint-2)
 - [Conclusion](#conclusion)
 
 ## Introduction
@@ -64,7 +64,7 @@ This API is used for video creation using synthesia feature.
 }
 ```
 
-### [disable-menu API](#endpoint-2)
+### [disable](#endpoint-2)
 
 #### `PUT /https://dev-api.videomagic.app/disable-menu/`
 
