@@ -37,7 +37,7 @@ This API is used for video creation using synthesia feature.
 - **Method:** `POST`
 - **Parameters:**
   - Parameter 1: 
-```json
+```javascript
 {
     "test": true,
     "input": [{
@@ -53,7 +53,7 @@ This API is used for video creation using synthesia feature.
 
 - **Status Code:** 200 OK
 - **Response Body:** 
-```json
+```javascript
 {
     "createdAt": 1695288113,
     "id": "2cc145e4-dc88-4859-9726-039e9e428326",
@@ -75,7 +75,7 @@ Description of what this endpoint does.
 - **Method:** `PUT`
 - **Parameters:** 
   - Parameter 1: 
-```
+```javascript
 {
     "id": "4e4cb2f5-90ee-4565-9d71-64ec4bae2d4e",
     "value": 1
@@ -86,7 +86,7 @@ Description of what this endpoint does.
 
 - **Status Code:** 201 Created
 - **Response Body:** 
-```
+```javascript
 {
         status: "success",
         message: "Record updated successfully",
