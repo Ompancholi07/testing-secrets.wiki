@@ -7,7 +7,7 @@ Welcome to the documentation for our API. This document provides detailed inform
 - [Introduction](#introduction)
 - [Authentication](#authentication)
 - [API Endpoints](#endpoints)
-  - [synthesia-automation](#endpoint-1)
+  - [synthesia-automation]
   - [disable-menu](#endpoint-2)
 - [Conclusion](#conclusion)
 
