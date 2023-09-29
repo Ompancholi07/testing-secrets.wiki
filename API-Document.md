@@ -25,7 +25,7 @@ Explain how users can authenticate with your API, whether it uses API keys, OAut
 
 Here we are working on demo documentation of synthesia API and disable-menu API
 
-### [API Endpoints][synthesia-automation](#endpoint-1)
+### [API Endpoints](synthesia-automation)(#endpoint-1)
 
 #### `POST /https://api.synthesia.io/v2/videos`
 
