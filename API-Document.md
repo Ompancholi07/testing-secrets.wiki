@@ -64,7 +64,7 @@ This API is used for video creation using synthesia feature.
 }
 ```
 
-### [disable-menu](#disable-menu)
+### disable-menu
 
 #### `PUT /https://dev-api.videomagic.app/disable-menu/`
 
