@@ -7,8 +7,8 @@ Welcome to the documentation for our API. This document provides detailed inform
 - [Introduction](#introduction)
 - [Authentication](#authentication)
 - [API Endpoints](#endpoints)
-  - [synthesia-automation]()
-  - [disable](#endpoint-2)
+  - [synthesia-automation](#endpoint-1)
+  - [disable-menu](#endpoint-2)
 - [Conclusion](#conclusion)
 
 ## Introduction
@@ -25,7 +25,7 @@ Explain how users can authenticate with your API, whether it uses API keys, OAut
 
 Here we are working on demo documentation of synthesia API and disable-menu API
 
-### [synthesia-automation](#endpoint-1)
+### synthesia-automation
 
 #### `POST /https://api.synthesia.io/v2/videos`
 
